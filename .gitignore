@@ -1,0 +1,10 @@
+```
+
+---
+
+## 9. Add `.gitignore`
+```
+node_modules/
+dist/
+*.env
+.npmrc
